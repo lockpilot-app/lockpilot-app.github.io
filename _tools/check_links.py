@@ -15,6 +15,7 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://lockpilot-app.github.io"
 SKIP = {"privacy.html", "support.html"}  # kept unchanged on purpose
+SKIP_PREFIX = ("google",)  # Search Console verification files
 
 
 class P(HTMLParser):
@@ -53,7 +54,7 @@ def main():
     pages = {}
     for f in sorted(ROOT.rglob("*.html")):
         rel = f.relative_to(ROOT).as_posix()
-        if rel.startswith(("_", ".")) or rel in SKIP: continue
+        if rel.startswith(("_", ".") + SKIP_PREFIX) or rel in SKIP: continue
         p = P(); p.feed(f.read_text(encoding="utf-8")); pages[f] = p
     for f, p in pages.items():
         rel = f.relative_to(ROOT).as_posix()

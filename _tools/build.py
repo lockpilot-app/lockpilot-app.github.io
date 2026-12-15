@@ -16,7 +16,7 @@ SITE = "https://lockpilot-app.github.io"
 APP_NAME = "LockPilot: App Lock"
 APP_ID = "6821534844"        # numeric App Store ID, e.g. 6740000000
 PT = "129195868"                # provider token from App Store Connect campaign link
-GSC = "GSC_TODO"              # Google Search Console verification token
+GSC = ""  # optional meta token; ownership is verified by googled8ae660351fd5485.html in the repo root
 CONTACT = "lockapppilot@gmail.com"
 
 
@@ -37,7 +37,7 @@ def head(meta):
     url = SITE + meta["path"]
     ct = meta["ct"]
     extra = []
-    if meta.get("type") == "home":
+    if meta.get("type") == "home" and GSC:
         extra.append(f'<meta name="google-site-verification" content="{GSC}">')
     robots = '<meta name="robots" content="noindex">' if meta.get("noindex") else ""
     return f"""<!DOCTYPE html>
