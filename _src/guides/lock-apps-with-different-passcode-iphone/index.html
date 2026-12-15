@@ -1,0 +1,96 @@
+<!--META
+{"title":"How to Lock Apps With a Different Passcode on iPhone",
+ "h1":"How to lock apps with a different passcode than your iPhone",
+ "description":"iPhone's own app lock always accepts your iPhone passcode. Here are the two ways to lock apps with a separate code: a Screen Time passcode or an app lock.",
+ "path":"/guides/lock-apps-with-different-passcode-iphone/","ct":"seo-lock-different-passcode","type":"guide","nav":"guides",
+ "crumb":"Lock apps with a different passcode","published":"2026-12-15","modified":"2026-12-15"}
+META-->
+<div class="read">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li aria-current="page">Different passcode</li></ol></nav>
+<article class="post">
+<h1>How to lock apps with a different passcode than your iPhone</h1>
+<p class="meta">Updated <time datetime="2026-12-15">December 15, 2026</time> · Checked on iOS 27</p>
+
+<div class="answer">
+<p>You can't with iPhone's built-in app lock: it always accepts Face ID, Touch ID or your iPhone passcode.</p>
+<p>To use a separate code, set a <strong>Screen Time passcode</strong> and block the apps with Screen Time, or use an app lock with its own PIN, such as LockPilot. Either way, keep the Screen Time passcode secret so nobody can switch the lock off in Settings.</p>
+</div>
+
+<nav class="toc" aria-label="On this page"><strong>On this page</strong>
+<ol>
+<li><a href="#why">Why the built-in lock uses your iPhone passcode</a></li>
+<li><a href="#screen-time-passcode">Way 1: a Screen Time passcode</a></li>
+<li><a href="#own-pin">Way 2: an app lock with its own PIN</a></li>
+<li><a href="#compare">Which of the two to choose</a></li>
+<li><a href="#which-method">Quiz: which method fits you?</a></li>
+</ol></nav>
+
+<h2 id="why">Why the built-in lock uses your iPhone passcode</h2>
+<p>Since iOS 18 you can lock an app by touching and holding its icon and tapping Require Face ID. Apple designed it to protect apps from people who borrow your phone, so it falls back to your iPhone passcode when Face ID doesn't match (<a href="https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios" rel="noopener">Apple</a>). There is no setting to give one app its own code.</p>
+<p>That is fine until someone close to you knows your passcode: a partner, a family member, or a child who watched you type it. For them, a locked app is not locked.</p>
+<p>The <strong>Hidden</strong> folder works the same way. It opens with Face ID or your iPhone passcode, so it can't have a passcode of its own either.</p>
+
+<h2 id="screen-time-passcode">Way 1: a Screen Time passcode (built in)</h2>
+<p>Your iPhone can hold two codes: the passcode that unlocks the phone, and a Screen Time passcode that protects Screen Time settings. Apps blocked by Screen Time ask for the second one.</p>
+<ol>
+<li>Open Settings > Screen Time and turn it on if it is off.</li>
+<li>Set a <strong>Screen Time passcode</strong> that is different from your iPhone passcode.</li>
+<li><strong>On iOS 27:</strong> use <strong>Screen Time Schedule</strong> to choose when apps are available, and <strong>Time Allowances</strong> to give a category a daily amount of time. Leave the apps you always need under <strong>Always Allowed</strong>.</li>
+<li><strong>On iOS 26 or earlier:</strong> go to <strong>App Limits</strong> > <strong>Add Limit</strong>, pick the apps, set the time to 1 minute and turn on <strong>Block at End of Limit</strong>.</li>
+</ol>
+<figure class="shot"><div class="shot-todo">TODO SCREENSHOT 2-1: Screen Time passcode screen, then Time Allowances on iOS 27.</div></figure>
+<p><strong>What to expect:</strong> Screen Time is built around time, not around a lock you tap open, and there is no Face ID option for the Screen Time passcode. If all you want is "these apps are blocked at night" or "games stop after an hour", it is a good, free answer.</p>
+
+<h2 id="own-pin">Way 2: an app lock with its own PIN</h2>
+<p>App lock apps use Apple's Screen Time system but show their own lock screen with their own code. Here is how it works in LockPilot, our app:</p>
+<ol>
+<li>Open LockPilot and allow Screen Time access when iOS asks.</li>
+<li>Create a PIN of 4 to 6 digits that is not your iPhone passcode. Turn on Face ID if you want it, and create a recovery code in LockPilot > Settings in case you forget the PIN.</li>
+<li>Create a lock group, choose the apps or websites, and choose <strong>always</strong>, a <strong>schedule</strong>, or a <strong>daily limit</strong>.</li>
+<li>Set a Screen Time passcode on the iPhone (Settings > Screen Time). Without it, anyone holding the phone can turn off LockPilot's access in Settings, which removes every lock.</li>
+</ol>
+<figure class="shot"><div class="shot-todo">TODO SCREENSHOT 2-2: LockPilot PIN setup screen, then a lock group set to Always, on a real iPhone.</div></figure>
+<h3 id="open-locked">Opening a locked app</h3>
+<p>Tap the app, then tap <strong>Quick unlock</strong>. A LockPilot notification drops down; tap it, use Face ID or type your PIN, and the app unlocks for the Quick unlock time you set (15 minutes by default). Then it locks again by itself. iOS doesn't let a lock screen open another app directly, which is why the notification step is there.</p>
+<figure class="shot"><div class="shot-todo">TODO SCREENSHOT 2-3: LockPilot lock screen with the Quick unlock button, and the notification.</div></figure>
+
+<h2 id="compare">Which of the two to choose</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Screen Time passcode</th><th>App lock with own PIN</th></tr></thead>
+<tbody>
+<tr><td>Separate from iPhone passcode</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+<tr><td>Cost</td><td>Free, built in</td><td>LockPilot is free with ads</td></tr>
+<tr><td>Lock always, not only by time</td><td class="n">Only with the 1-minute trick</td><td class="y">Yes</td></tr>
+<tr><td>Set hours and daily limits</td><td class="y">Yes</td><td class="y">Yes, per lock group</td></tr>
+<tr><td>Face ID to unlock</td><td class="n">No, the code</td><td class="y">Yes, or the PIN</td></tr>
+<tr><td>Needs a Screen Time passcode to stay locked</td><td>It is the Screen Time passcode</td><td>Yes, set one too</td></tr>
+</tbody></table></div>
+<p>About those step-by-step videos that build a "custom password" with Shortcuts: they are workarounds made from automations. Test one yourself before you trust it with anything private.</p>
+
+{{T1}}
+
+<h2 id="when-app">When you need an app</h2>
+<p>If time limits are what you are after, Screen Time is enough and costs nothing. An app is worth it when you want certain apps locked all the time with a code only you know, with Face ID for yourself, and a quick unlock that locks again on its own.</p>
+<div class="app-box">
+<svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#FF6B35"/><path d="M22 28v-5a10 10 0 0 1 20 0v5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><rect x="16" y="28" width="32" height="24" rx="6" fill="#fff"/><circle cx="32" cy="38" r="3.4" fill="#FF6B35"/><rect x="30.4" y="39" width="3.2" height="7" rx="1.6" fill="#FF6B35"/></svg>
+<div>
+<h3>LockPilot: App Lock</h3>
+<p>Our app. A PIN that is not your iPhone passcode, Face ID if you want it, a recovery code, and lock groups that lock always, on a schedule or after a daily limit. Free with ads; LockPilot Pro removes the ads.</p>
+<a class="btn btn-primary" href="{{STORE}}">Get LockPilot on the App Store</a>
+</div>
+</div>
+
+<h2 id="faq">Common questions</h2>
+<details><summary>Can you have two different passcodes on an iPhone?</summary><p>Yes, in a way: the passcode that unlocks the iPhone and the Screen Time passcode. An app lock like LockPilot adds its own PIN on top.</p></details>
+<details><summary>Can I have a different passcode for my hidden apps?</summary><p>No. The Hidden folder opens with Face ID, Touch ID or your iPhone passcode.</p></details>
+<details><summary>Can I give each app its own passcode?</summary><p>Not with the built-in lock. In LockPilot, one PIN protects all your lock groups.</p></details>
+<details><summary>What if I forget my LockPilot PIN?</summary><p>On the PIN screen tap Forgot code? and reset it with Face ID or with your 12-character recovery code.</p></details>
+
+<h2 id="related">Related guides</h2>
+<ul class="related">
+<li><a href="/guides/how-to-lock-apps-on-iphone/">How to lock apps on iPhone: every method compared<span>Face ID lock, hiding, Screen Time, Guided Access and app locks</span></a></li>
+<li><a href="/guides/">All LockPilot guides<span>Plain answers about locking apps on iPhone</span></a></li>
+<li><a href="/support.html">How to use LockPilot<span>Setup, unlocking, forgotten PIN</span></a></li>
+</ul>
+</article>
+</div>
