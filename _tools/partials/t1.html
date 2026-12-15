@@ -1,0 +1,43 @@
+<section class="tool" id="which-method" aria-labelledby="t1-title" data-store="{{STORE}}">
+  <span class="tool-tag">Free tool · 4 questions</span>
+  <h2 id="t1-title">Which way to lock apps fits you?</h2>
+  <p class="mt0">Answer four questions. You get one method, built-in first when the built-in one is enough. Nothing you pick leaves this page.</p>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <form id="t1" novalidate>
+    <fieldset>
+      <legend>1. Who are you keeping the apps from?</legend>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="who" id="w1" value="borrow"><label for="w1">Someone who borrows my phone for a minute</label></div>
+        <div class="opt"><input type="radio" name="who" id="w2" value="knows"><label for="w2">Someone who knows my iPhone passcode</label></div>
+        <div class="opt"><input type="radio" name="who" id="w3" value="child"><label for="w3">A child who uses my iPhone</label></div>
+        <div class="opt"><input type="radio" name="who" id="w4" value="self"><label for="w4">Myself. I want to use some apps less</label></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>2. Which iOS is your iPhone on?</legend>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="ios" id="i1" value="18"><label for="i1">iOS 18 or later</label></div>
+        <div class="opt"><input type="radio" name="ios" id="i2" value="17"><label for="i2">iOS 17 or earlier</label></div>
+        <div class="opt"><input type="radio" name="ios" id="i3" value="unknown"><label for="i3">Not sure</label></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>3. Should the lock depend on time?</legend>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="time" id="t1a" value="no"><label for="t1a">No, just lock them</label></div>
+        <div class="opt"><input type="radio" name="time" id="t1b" value="schedule"><label for="t1b">Yes, at set hours (like bedtime)</label></div>
+        <div class="opt"><input type="radio" name="time" id="t1c" value="limit"><label for="t1c">Yes, after a daily time limit</label></div>
+        <div class="opt"><input type="radio" name="time" id="t1d" value="focus"><label for="t1d">Yes, lock everything for a while so I can focus</label></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>4. Do you need a code that is different from your iPhone passcode?</legend>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="pin" id="p1" value="no"><label for="p1">No, Face ID or my passcode is fine</label></div>
+        <div class="opt"><input type="radio" name="pin" id="p2" value="yes"><label for="p2">Yes, a separate code</label></div>
+      </div>
+    </fieldset>
+  </form>
+  <div class="result" id="t1-result" hidden aria-live="polite"></div>
+</section>
+<script src="/assets/t1.js" defer></script>
