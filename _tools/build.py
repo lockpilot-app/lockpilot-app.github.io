@@ -14,7 +14,7 @@ import json, re, html, pathlib, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://lockpilot-app.github.io"
 APP_NAME = "LockPilot: App Lock"
-APP_ID = "APP_ID_TODO"        # numeric App Store ID, e.g. 6740000000
+APP_ID = "6821534844"        # numeric App Store ID, e.g. 6740000000
 PT = "PT_TODO"                # provider token from App Store Connect campaign link
 GSC = "GSC_TODO"              # Google Search Console verification token
 CONTACT = "lockapppilot@gmail.com"
