@@ -28,18 +28,9 @@ META-->
 <h2 id="why">Why the built-in lock uses your iPhone passcode</h2>
 <p>Since iOS 18 you can lock an app by touching and holding its icon and tapping Require Face ID. Apple designed it to protect apps from people who borrow your phone, so it falls back to your iPhone passcode when Face ID doesn't match (<a href="https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios" rel="noopener">Apple</a>). There is no setting to give one app its own code.</p>
 <p>That is fine until someone close to you knows your passcode: a partner, a family member, or a child who watched you type it. For them, a locked app is not locked.</p>
-<p>The <strong>Hidden</strong> folder works the same way. It opens with Face ID or your iPhone passcode, so it can't have a passcode of its own either.</p>
 
 <h2 id="screen-time-passcode">Way 1: a Screen Time passcode (built in)</h2>
-<p>Your iPhone can hold two codes: the passcode that unlocks the phone, and a Screen Time passcode that protects Screen Time settings. Apps blocked by Screen Time ask for the second one.</p>
-<ol>
-<li>Open Settings > Screen Time and turn it on if it is off.</li>
-<li>Set a <strong>Screen Time passcode</strong> that is different from your iPhone passcode.</li>
-<li><strong>On iOS 27:</strong> use <strong>Screen Time Schedule</strong> to choose when apps are available, and <strong>Time Allowances</strong> to give a category a daily amount of time. Leave the apps you always need under <strong>Always Allowed</strong>.</li>
-<li><strong>On iOS 26 or earlier:</strong> go to <strong>App Limits</strong> > <strong>Add Limit</strong>, pick the apps, set the time to 1 minute and turn on <strong>Block at End of Limit</strong>.</li>
-</ol>
-<figure class="shot"><div class="shot-todo">TODO SCREENSHOT 2-1: Screen Time passcode screen, then Time Allowances on iOS 27.</div></figure>
-<p><strong>What to expect:</strong> Screen Time is built around time, not around a lock you tap open, and there is no Face ID option for the Screen Time passcode. If all you want is "these apps are blocked at night" or "games stop after an hour", it is a good, free answer.</p>
+<p>In Settings > Screen Time, set a Screen Time passcode that differs from your iPhone passcode, then block apps by time: Screen Time Schedule and Time Allowances on iOS 27, or Downtime and App Limits on older versions. It is free, but it is built for time limits rather than a lock you tap open, and it has no Face ID option.</p>
 
 <h2 id="own-pin">Way 2: an app lock with its own PIN</h2>
 <p>App lock apps use Apple's Screen Time system but show their own lock screen with their own code. Here is how it works in LockPilot, our app:</p>
@@ -91,7 +82,7 @@ META-->
 
 <h2 id="related">Related guides</h2>
 <ul class="related">
-<li><a href="/guides/how-to-lock-apps-on-iphone/">How to lock apps on iPhone: every method compared<span>Face ID lock, hiding, Screen Time, Guided Access and app locks</span></a></li>
+<li><a href="/guides/how-to-lock-apps-on-iphone/">How to lock apps on iPhone<span>The built-in lock in short, then LockPilot step by step</span></a></li>
 <li><a href="/guides/">All LockPilot guides<span>Plain answers about locking apps on iPhone</span></a></li>
 <li><a href="/support.html">How to use LockPilot<span>Setup, unlocking, forgotten PIN</span></a></li>
 </ul>
