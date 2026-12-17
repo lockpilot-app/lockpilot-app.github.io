@@ -138,7 +138,8 @@ def build(src):
     meta = json.loads(m.group(1))
     body = text[m.end():]
     page = head(meta) + "\n" + header(meta.get("nav", "")) + "\n" + body.strip() + "\n" + footer()
-    page = page.replace("{{T1}}", (ROOT / "_tools/partials/t1.html").read_text(encoding="utf-8"))
+    for tool in ("T1", "T2"):
+        page = page.replace("{{" + tool + "}}", (ROOT / f"_tools/partials/{tool.lower()}.html").read_text(encoding="utf-8"))
     page = page.replace("{{STORE}}", store_url(meta["ct"]).replace("&", "&amp;"))
     page = page.replace("{{CT}}", meta["ct"])
     page = re.sub(r"\n\s*\n+", "\n", page)

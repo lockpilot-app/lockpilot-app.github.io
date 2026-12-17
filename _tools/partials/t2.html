@@ -1,0 +1,31 @@
+<section class="tool" id="night-planner" aria-labelledby="t2-title" data-store="{{STORE}}">
+  <span class="tool-tag">Free tool · lock schedule</span>
+  <h2 id="t2-title">Plan your night lock</h2>
+  <p class="mt0">Pick the nights and the hours. The grid shows when the apps would be locked, and how much time that frees up. Nothing you pick leaves this page.</p>
+  <div class="t2-presets" role="group" aria-label="Quick picks">
+    <button type="button" class="btn btn-ghost btn-sm" data-days="0,1,2,3,4" data-start="21:00" data-end="07:00">School nights, 9 PM to 7 AM</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-days="0,1,2,3,4,5,6" data-start="22:00" data-end="07:00">Every night, 10 PM to 7 AM</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-days="0,1,2,3,4,5,6" data-start="23:00" data-end="06:30">Every night, 11 PM to 6:30 AM</button>
+  </div>
+  <form id="t2" novalidate>
+    <fieldset>
+      <legend>Lock starts on these nights</legend>
+      <div class="t2-days">
+        <div class="opt"><input type="checkbox" id="d0" value="0"><label for="d0">Sun</label></div>
+        <div class="opt"><input type="checkbox" id="d1" value="1"><label for="d1">Mon</label></div>
+        <div class="opt"><input type="checkbox" id="d2" value="2"><label for="d2">Tue</label></div>
+        <div class="opt"><input type="checkbox" id="d3" value="3"><label for="d3">Wed</label></div>
+        <div class="opt"><input type="checkbox" id="d4" value="4"><label for="d4">Thu</label></div>
+        <div class="opt"><input type="checkbox" id="d5" value="5"><label for="d5">Fri</label></div>
+        <div class="opt"><input type="checkbox" id="d6" value="6"><label for="d6">Sat</label></div>
+      </div>
+    </fieldset>
+    <div class="t2-times">
+      <label>Lock at<select id="t2-start"></select></label>
+      <label>Open at<select id="t2-end"></select></label>
+    </div>
+  </form>
+  <div class="t2-grid" id="t2-grid" aria-hidden="true"></div>
+  <div class="result" id="t2-result" aria-live="polite"></div>
+</section>
+<script src="/assets/t2.js" defer></script>
