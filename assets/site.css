@@ -197,3 +197,17 @@ figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:8px}
 .gallery figure{margin:0}
 @media (max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
 figure.shot img{width:100%;height:auto}
+/* T2 night lock planner */
+.t2-presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.t2-days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.t2-days .opt label{text-align:center;padding:12px 2px;font-size:15px}
+.t2-times{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 18px}
+.t2-times label{display:flex;flex-direction:column;gap:6px;font-weight:800;font-size:15px}
+.t2-times select{font:inherit;font-weight:400;font-size:16px;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.t2-grid{margin:0 0 16px;font-size:12px;color:var(--muted)}
+.t2-scale,.t2-row{display:grid;grid-template-columns:36px 1fr;align-items:center;gap:6px}
+.t2-scale div{display:flex}.t2-scale div span{width:25%}
+.t2-row{margin:3px 0}
+.t2-bar{display:grid;grid-template-columns:repeat(48,1fr);height:18px;border-radius:6px;overflow:hidden;background:var(--line);gap:1px}
+.t2-bar i{background:var(--bg)}
+.t2-bar i.on{background:var(--brand)}
